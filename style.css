@@ -1452,3 +1452,11 @@ a.contact-line:hover {
         right: 14px;
     }
 }
+/* RTL (Arabic page) */
+[dir=rtl]{--font-display:'Tajawal',sans-serif;--font-body:'Tajawal',sans-serif;--font-mono:'Tajawal',sans-serif}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0;line-height:1.4}
+[dir=rtl] .faq-question{text-align:right}
+[dir=rtl] .editor-window,[dir=rtl] .browser-url{direction:ltr}
+[dir=rtl] .form-group select{background-position:left 16px center}
+[dir=rtl] .whatsapp-float{right:auto;left:24px}
+@media(min-width:721px){[dir=rtl] .header{padding:12px 22px 12px 14px}}

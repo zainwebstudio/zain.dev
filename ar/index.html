@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>زين يوسف — مواقع تنمّي نشاطك التجاري</title>
+    <meta name="description"
+        content="زين يوسف، مطوّر مواقع في جدة بالمملكة العربية السعودية. أبني مواقع سريعة مهيأة لجلب العملاء للنوادي الرياضية ووكالات السفر والعقارات والأعمال المحلية.">
+
+    <link rel="alternate" hreflang="en" href="https://zain.akhnd.com/">
+    <link rel="alternate" hreflang="ar" href="https://zain.akhnd.com/ar/">
+    <link rel="alternate" hreflang="x-default" href="https://zain.akhnd.com/">
+    <link rel="icon" href="/assets/z.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#home" class="logo-link">
+                <img src="/assets/z.svg" alt="Zain Web Studio" class="logo-img">
+                <span class="logo-word">zain<span class="logo-dot">.</span>dev</span>
+            </a>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="فتح القائمة" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="header-nav" id="headerNav" aria-label="القائمة الرئيسية">
+                <a href="#home">الرئيسية</a>
+                <a href="#work">أعمالي</a>
+                <a href="#services">الخدمات</a>
+                <a href="#skills">المهارات</a>
+                <a href="#process">آلية العمل</a>
+                <a href="#faq">الأسئلة</a>
+                <a href="/" hreflang="en" lang="en">English</a>
+                <a href="#contact" class="header-cta">تواصل معي</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============ HERO ============ -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> مطوّر مواقع &middot; جدة، السعودية</p>
+                    <h1>مواقع <span class="text-gradient">تنمّي نشاطك التجاري</span>، لا مجرد حضور على الإنترنت.</h1>
+                    <p class="hero-sub">أصمّم وأبني مواقع سريعة مهيأة لتحويل الزوار إلى عملاء، للنوادي الرياضية ووكالات السفر والوسطاء العقاريين والأعمال المحلية — أربعة مواقع لعملاء تعمل الآن والعدد في ازدياد.</p>
+                    <div class="hero-buttons">
+                        <a href="#work" class="btn btn-primary">شاهد أعمالي <i class="fas fa-arrow-left"></i></a>
+                        <a href="#contact" class="btn btn-outline">احجز استشارة مجانية</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat"><span class="hero-stat-num">4</span><span>مواقع لعملاء</span></div>
+                        <div class="hero-stat"><span class="hero-stat-num">5–7</span><span>أيام للتسليم</span></div>
+                        <div class="hero-stat"><span class="hero-stat-num">30</span><span>يومًا دعم مجاني</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal" aria-hidden="true">
+                    <div class="editor-window" dir="ltr">
+                        <div class="editor-topbar">
+                            <div class="editor-dots"><span></span><span></span><span></span></div>
+                            <div class="editor-tabs">
+                                <span class="editor-tab active">index.html</span>
+                                <span class="editor-tab">style.css</span>
+                                <span class="editor-tab">script.js</span>
+                            </div>
+                        </div>
+                        <div class="editor-body">
+                            <pre
+                                class="editor-code"><code><span class="ln">1</span><span class="tok-comment">// zain-web-studio/client.js</span>
+<span class="ln">2</span><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
+<span class="ln">3</span>  <span class="tok-prop">name</span><span class="tok-punc">:</span> <span class="tok-str">"Zain Yousaf"</span><span class="tok-punc">,</span>
+<span class="ln">4</span>  <span class="tok-prop">based</span><span class="tok-punc">:</span> <span class="tok-str">"Jeddah, Saudi Arabia"</span><span class="tok-punc">,</span>
+<span class="ln">5</span>  <span class="tok-prop">worksWith</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"gyms"</span><span class="tok-punc">,</span> <span class="tok-str">"travel"</span><span class="tok-punc">,</span> <span class="tok-str">"real&nbsp;estate"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+<span class="ln">6</span>  <span class="tok-prop">available</span><span class="tok-punc">:</span> <span class="tok-kw">true</span><span class="tok-punc">,</span>
+<span class="ln">7</span><span class="tok-punc">}</span><span class="tok-punc">;</span>
+<span class="ln">8</span>
+<span class="ln">9</span><span class="tok-var">developer</span><span class="tok-punc">.</span><span class="tok-fn">build</span><span class="tok-punc">(</span><span class="tok-var">yourBusiness</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="typing-cursor">&nbsp;</span></code></pre>
+                        </div>
+                        <div class="editor-statusbar">
+                            <span><i class="fas fa-code-branch"></i> main</span>
+                            <span class="status-ok"><i class="fas fa-circle"></i> live</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SERVICES ============ -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> ما أبنيه</p>
+                    <h2>مواقع مصممة لمجال عملك</h2>
+                    <p class="section-sub">ليست قالبًا واحدًا للجميع — كل موقع يبدأ مما يدفع عملاءك فعلًا للحجز أو الاتصال أو الشراء.</p>
+                </div>
+                <div class="grid-4 reveal">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+                        <h3>النوادي الرياضية واللياقة</h3>
+                        <p>خطط الاشتراك وملفات المدربين وجداول الحصص وحجز الحصة التجريبية.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-plane-departure"></i></div>
+                        <h3>السفر والسياحة</h3>
+                        <p>عرض الباقات ومعارض الوجهات وأنظمة حجز الفنادق والمركبات.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-building"></i></div>
+                        <h3>العقارات</h3>
+                        <p>قوائم العقارات وفلاتر البحث وملفات الوكلاء واستقبال طلبات العملاء.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-store"></i></div>
+                        <h3>الأعمال المحلية</h3>
+                        <p>معارض السيارات والمطاعم والعيادات — وكل نشاط يريد تحويل الزوار إلى اتصالات.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="skills-layout">
+                    <div class="skills-lead reveal">
+                        <p class="eyebrow"><span class="eyebrow-bracket">//</span> المهارة الأساسية</p>
+                        <h2>كود مخصص عندما تحتاجه. <span class="text-gradient">ووردبريس عندما تريد التعديل بنفسك.</span></h2>
+                        <p class="section-sub">أختار الأسلوب المناسب لهدفك: كود مكتوب يدويًا للمميزات المخصصة والسرعة، أو ووردبريس عندما تريد تعديل المحتوى بنفسك.</p>
+                        <div class="skills-badge">
+                            <i class="fas fa-code"></i>
+                            <div><strong>كود يدوي أو ووردبريس</strong><span>HTML · CSS · JS — بلا قيود منشئات الصفحات</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-list reveal">
+                        <div class="skill-row">
+                            <div class="skill-row-top">
+                                <h3>كود مخصص من الصفر</h3><span class="skill-level">الأساس</span>
+                            </div>
+                            <p>يُبنى من الصفر ومطابق للتصميم بدقة. كل حركة وتخطيط وتفاعل مصمم لما يحتاجه المشروع، دون قيود القوالب.</p>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-row-top">
+                                <h3>قابل للتخصيص بالكامل</h3>
+                            </div>
+                            <p>تحتاج نظام حجز أو حاسبة أو تخطيطًا غير مألوف؟ إن كان يعمل في المتصفح فيمكن بناؤه، دون الاعتماد على إضافات.</p>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-row-top">
+                                <h3>ووردبريس وElementor</h3>
+                            </div>
+                            <p>للعملاء الذين يريدون تعديل المحتوى بأنفسهم بعد الإطلاق، أبني أيضًا على ووردبريس بنفس العناية بالتصميم وإدارة أسهل يوميًا.</p>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-row-top">
+                                <h3>الأداء أولًا</h3>
+                            </div>
+                            <p>الكود المكتوب يدويًا أخف افتراضيًا من مخرجات منشئات الصفحات، فتحميل أسرع دون عمل تحسين إضافي.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WORK / PORTFOLIO ============ -->
+        <section id="work" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> مشاريع قائمة</p>
+                    <h2>مشاريع منشورة وتعمل الآن</h2>
+                    <p class="section-sub">كل مشروع أدناه منشور ويعمل اليوم. افتحه لتراه مباشرة.</p>
+                </div>
+
+                <div class="portfolio-grid reveal">
+
+                    <article class="portfolio-item">
+                        <a href="http://swathealthgym.com/" target="_blank" rel="noopener" class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i> swathealthgym.com</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/swat-gym.png"
+                                    alt="Swat Health Gym website homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Swat Health Gym <span class="tag-stack tag-wp">WordPress</span></h3>
+                            <p>موقع اشتراكات بملفات المدربين وجدول الحصص وحجز حصة تجريبية، مبني لملء 8 مقاعد للمبتدئين شهريًا.</p>
+                            <a href="http://swathealthgym.com/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="https://executivetourstravels.com" target="_blank" rel="noopener"
+                            class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i> executivetourstravels.com</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/executive-tours.png"
+                                    alt="Executive Tours and Travels website homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Executive Tours &amp; Travels <span class="tag-stack tag-wp">WordPress</span></h3>
+                            <p>منصة سفر لشمال باكستان مع معارض الوجهات والبحث عن الفنادق وحجز تأجير المركبات.</p>
+                            <a href="https://executivetourstravels.com" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="http://asifrealestate.com/" target="_blank" rel="noopener" class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i> asifrealestate.com</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/asif-real-estate.png"
+                                    alt="Asif Real Estate website homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Asif Real Estate <span class="tag-stack tag-wp">WordPress</span></h3>
+                            <p>موقع قوائم عقارات مع فلاتر بحث بالمدينة والنوع والسعر وجمع بيانات العملاء في كل عقار.</p>
+                            <a href="http://asifrealestate.com/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="https://www.peakautos.free.nf/" target="_blank" rel="noopener" class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i> peakautos.free.nf</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/peak-autos.png"
+                                    alt="Peak Autos car dealership website homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Peak Autos <span class="tag-stack tag-wp">WordPress</span></h3>
+                            <p>موقع معرض سيارات مع عرض المخزون وحجز تجربة القيادة واستفسار واتساب بنقرة واحدة.</p>
+                            <a href="https://www.peakautos.free.nf/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="https://splendid-sunshine-2b1c77.netlify.app/" target="_blank" rel="noopener"
+                            class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i> splendid-sunshine-2b1c77.netlify.app</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/aura-resorts.png"
+                                    alt="Aura Resorts concept website homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Aura Resorts <span class="tag-stack tag-code">كود مخصص</span><span
+                                    class="tag-concept">مشروع شخصي</span></h3>
+                            <p>مشروع ذاتي لتطوير مستواي: تفاعلات تمرير وواجهة مخصصة بلا قوالب ولا إضافات.</p>
+                            <a href="https://splendid-sunshine-2b1c77.netlify.app/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="https://auditpass.akhnd.com/" target="_blank" rel="noopener" class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i>auditpass.akhnd.com</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/auditpass.png" alt="Auditpass homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Auditpass <span class="tag-stack tag-code">كود مخصص</span><span
+                                    class="tag-concept">مشروع شخصي</span></h3>
+                            <p>AuditPass — صفحة هبوط وتطبيق ويب SaaS. منصة متكاملة لإنشاء وثائق الامتثال تساعد مؤسسي الشركات الناشئة على إنشاء سياسات SOC 2 وISO 27001 وGDPR وHIPAA فورًا.</p>
+                            <a href="https://auditpass.akhnd.com/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="https://tools.akhnd.com/" target="_blank" rel="noopener" class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i>tools.akhnd.com</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/tools.png" alt="Tools homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Tools <span class="tag-stack tag-code">كود مخصص</span><span
+                                    class="tag-concept">مشروع شخصي</span></h3>
+                            <p>مجموعة أدوات مجانية سريعة التحميل للاستخدام اليومي، بلا تسجيل ولا تحميل، نتائج فورية.</p>
+                            <a href="https://tools.akhnd.com/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <a href="https://notepad.akhnd.com/" target="_blank" rel="noopener" class="browser-frame">
+                            <div class="browser-topbar">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url"><i class="fas fa-lock"></i>notepad.akhnd.com</div>
+                            </div>
+                            <div class="browser-shot">
+                                <img src="/assets/notepad.png" alt="Notepad homepage" loading="lazy">
+                            </div>
+                        </a>
+                        <div class="portfolio-info">
+                            <h3>Notepad <span class="tag-stack tag-code">كود مخصص</span><span
+                                    class="tag-concept">مشروع شخصي</span></h3>
+                            <p>مفكرة إلكترونية مجانية لتدوين الأفكار والملاحظات بسرعة مع ميزات إضافية كثيرة.</p>
+                            <a href="https://notepad.akhnd.com/" target="_blank" rel="noopener"
+                                class="portfolio-link">زيارة الموقع <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WHY ============ -->
+        <section id="why" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> لماذا تعمل معي</p>
+                    <h2>ما ستحصل عليه فعلًا</h2>
+                    <p class="section-sub">بلا مبالغة. هذا ما ينطبق على كل مشروع أتولاه.</p>
+                </div>
+                <div class="grid-2 reveal">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                        <div class="why-text">
+                            <h3>الجوال أولًا دائمًا</h3>
+                            <p>كل موقع متجاوب بالكامل ويُفحص على هواتف حقيقية قبل التسليم.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fas fa-bolt"></i></div>
+                        <div class="why-text">
+                            <h3>سرعة تحميل عالية</h3>
+                            <p>صور محسّنة وكود خفيف، بلا تضخم يبطئ موقعك.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fas fa-magnifying-glass"></i></div>
+                        <div class="why-text">
+                            <h3>بنية جاهزة لمحركات البحث</h3>
+                            <p>HTML نظيف وعناوين صحيحة ووسوم وصفية وخريطة موقع منذ اليوم الأول.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fas fa-comments"></i></div>
+                        <div class="why-text">
+                            <h3>تواصل واضح</h3>
+                            <p>تحديثات منتظمة أثناء التنفيذ، بلا انقطاع ولا غموض.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fas fa-sliders"></i></div>
+                        <div class="why-text">
+                            <h3>سهل الإدارة</h3>
+                            <p>مبني بحيث تعدّل النصوص والصور والأسعار دون لمس الكود.</p>
+                        </div>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
+                        <div class="why-text">
+                            <h3>دعم مجاني 30 يومًا</h3>
+                            <p>أبقى متاحًا شهرًا كاملًا بعد الإطلاق دون تكلفة إضافية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TECH STACK ============ -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> التقنيات</p>
+                    <h2>الأدوات خلف كل موقع</h2>
+                </div>
+                <div class="tech-row reveal">
+                    <span class="tech-chip"><i class="fab fa-wordpress"></i> WordPress</span>
+                    <span class="tech-chip"><i class="fab fa-html5"></i> HTML5</span>
+                    <span class="tech-chip"><i class="fab fa-css3-alt"></i> CSS3</span>
+                    <span class="tech-chip"><i class="fab fa-js"></i> JavaScript</span>
+                    <span class="tech-chip"><i class="fab fa-php"></i> PHP</span>
+                    <span class="tech-chip"><i class="fas fa-database"></i> MySQL</span>
+                    <span class="tech-chip"><i class="fab fa-figma"></i> Figma</span>
+                    <span class="tech-chip"><i class="fab fa-git-alt"></i> Git</span>
+                    <span class="tech-chip"><i class="fas fa-cart-shopping"></i> WooCommerce</span>
+                    <span class="tech-chip"><i class="fas fa-bolt-lightning"></i> Elementor</span>
+                    <span class="tech-chip"><i class="fas fa-server"></i> cPanel</span>
+                    <span class="tech-chip"><i class="fas fa-lock"></i> SSL &amp; Security</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROCESS ============ -->
+        <section id="process" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> كيف نعمل</p>
+                    <h2>أربع خطوات من البداية إلى الإطلاق</h2>
+                    <p class="section-sub">الترتيب مهم، فكل خطوة تعتمد على التي قبلها.</p>
+                </div>
+                <div class="grid-4 reveal">
+                    <div class="step">
+                        <div class="step-number">01</div>
+                        <h3>مكالمة تعارف</h3>
+                        <p>نناقش أهدافك وجمهورك والمميزات التي لا غنى عنها.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">02</div>
+                        <h3>التصميم والاعتماد</h3>
+                        <p>أعدّ نموذج التصميم وأعدّله وفق ملاحظاتك.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">03</div>
+                        <h3>التطوير</h3>
+                        <p>أبني الموقع المتجاوب بالكامل وأختبره من البداية إلى النهاية.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">04</div>
+                        <h3>الإطلاق والدعم</h3>
+                        <p>يُطلق الموقع، مع 30 يومًا من الدعم المجاني بعده.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section id="faq" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> الأسئلة الشائعة</p>
+                    <h2>قبل أن تتواصل</h2>
+                </div>
+                <div class="faq-list reveal">
+                    <div class="faq-item">
+                        <button class="faq-question"><span>كم تكلفة الموقع؟</span><i
+                                class="fas fa-plus"></i></button>
+                        <div class="faq-answer-wrapper">
+                            <div class="faq-answer-inner">
+                                <p>تبدأ المشاريع من 1,500 ريال (حوالي 400 دولار) لموقع كامل من 5 صفحات. يعتمد السعر النهائي على المميزات والتعقيد، وتتوفر خطط دفع.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question"><span>كم يستغرق التنفيذ؟</span><i
+                                class="fas fa-plus"></i></button>
+                        <div class="faq-answer-wrapper">
+                            <div class="faq-answer-inner">
+                                <p>تستغرق المواقع القياسية من 5 إلى 7 أيام، والمشاريع الأكثر تعقيدًا بمميزات مخصصة من أسبوعين إلى 3 أسابيع.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question"><span>هل تقدم دعمًا بعد الإطلاق؟</span><i
+                                class="fas fa-plus"></i></button>
+                        <div class="faq-answer-wrapper">
+                            <div class="faq-answer-inner">
+                                <p>نعم، 30 يومًا من الدعم المجاني مشمولة في كل مشروع، وتتوفر خطط صيانة مستمرة بعد ذلك.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question"><span>ما طرق الدفع المقبولة؟</span><i
+                                class="fas fa-plus"></i></button>
+                        <div class="faq-answer-wrapper">
+                            <div class="faq-answer-inner">
+                                <p>تحويل بنكي وPayoneer وWise. الشروط المعتادة: 50% مقدمًا و50% عند التسليم.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question"><span>هل تعمل مع عملاء دوليين؟</span><i
+                                class="fas fa-plus"></i></button>
+                        <div class="faq-answer-wrapper">
+                            <div class="faq-answer-inner">
+                                <p>نعم، حول العالم. تتم المدفوعات الدولية عبر Payoneer أو Wise.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow"><span class="eyebrow-bracket">//</span> تواصل معي</p>
+                    <h2>لنبنِ موقعًا يحقق نتائج</h2>
+                    <p class="section-sub">استشارة مجانية بلا التزام. أخبرني عن مشروعك أدناه.</p>
+                </div>
+
+                <div class="contact-grid reveal">
+                    <form id="whatsappContactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group"><label for="whatsappName">الاسم</label><input type="text"
+                                    id="whatsappName" placeholder="اسمك" required></div>
+                            <div class="form-group"><label for="whatsappEmail">البريد الإلكتروني</label><input type="email" dir="ltr"
+                                    id="whatsappEmail" placeholder="you@email.com" required></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsappProject">نوع المشروع</label>
+                            <select id="whatsappProject" required>
+                                <option value="" disabled selected>اختر نوع المشروع</option>
+                                <option value="Gym / Fitness Website">موقع نادٍ رياضي</option>
+                                <option value="Travel / Tours Website">موقع سفر وسياحة</option>
+                                <option value="Real Estate Website">موقع عقارات</option>
+                                <option value="E-commerce / Online Store">متجر إلكتروني</option>
+                                <option value="Business / Corporate Website">موقع شركة</option>
+                                <option value="Restaurant / Cafe Website">موقع مطعم أو مقهى</option>
+                                <option value="Personal Portfolio / Resume">موقع شخصي / سيرة ذاتية</option>
+                                <option value="Other / Custom Project">مشروع آخر</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label for="whatsappMessage">تفاصيل المشروع</label><textarea
+                                id="whatsappMessage" rows="4" placeholder="أخبرني عن مشروعك..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">أرسل عبر واتساب <i
+                                class="fab fa-whatsapp"></i></button>
+                        <div id="whatsappFormStatus" role="status"></div>
+                    </form>
+
+                    <div class="contact-side">
+                        <div class="contact-card">
+                            <p class="eyebrow"><span class="eyebrow-bracket">//</span> مباشر</p>
+                            <a href="https://wa.me/923365416775" target="_blank" rel="noopener" class="contact-line"><i
+                                    class="fab fa-whatsapp"></i> <span dir="ltr">+92 336 5416775</span></a>
+                            <a href="mailto:zainwebstudio@gmail.com" class="contact-line"><i
+                                    class="fas fa-envelope"></i> <span dir="ltr">zainwebstudio@gmail.com</span></a>
+                            <div class="contact-line contact-line-static"><i class="fas fa-location-dot"></i> جدة، المملكة العربية السعودية</div>
+                        </div>
+                        <div class="contact-card">
+                            <p class="eyebrow"><span class="eyebrow-bracket">//</span> تابعني</p>
+                            <div class="contact-social">
+                                <a href="https://www.linkedin.com/in/zain-yousaf-akhund-56141b3ab" target="_blank"
+                                    rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/zainwebstudio/" target="_blank" rel="noopener"
+                                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://x.com/zainnwebstudio" target="_blank" rel="noopener"
+                                    aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="/assets/z.svg" alt="Zain Web Studio" class="footer-logo">
+                <span>zain<span class="logo-dot">.</span>dev</span>
+            </div>
+            <p>&copy; 2026 زين يوسف — مطوّر مواقع من جدة، المملكة العربية السعودية</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923365416775" target="_blank" rel="noopener" class="whatsapp-float"
+        aria-label="تواصل عبر واتساب"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
