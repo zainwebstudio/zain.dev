@@ -33,7 +33,7 @@ nav a.btn{color:#06130C;padding:8px 16px}
 .card{background:var(--p);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .25s}
 .card:hover{border-color:var(--blue)}
 .host{padding:9px 14px;font-size:.78rem;color:var(--m);border-bottom:1px solid var(--ln);direction:ltr;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.card img{aspect-ratio:16/10;width:100%;object-fit:cover;object-position:top;background:#0D1526}
+.card img{aspect-ratio:16/10;width:100%;height:auto;object-fit:cover;object-position:top;background:#0D1526}
 .info{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .info h3{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:1.05rem}
 .tag{font-size:.72rem;font-weight:500;font-style:normal;color:var(--blue);border:1px solid var(--ln);border-radius:6px;padding:1px 8px}
