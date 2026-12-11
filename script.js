@@ -85,7 +85,7 @@ document.getElementById('whatsappContactForm')?.addEventListener('submit', funct
     const text = `*New Client Inquiry*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Email:* ${encodeURIComponent(email)}%0A*Project:* ${encodeURIComponent(project)}%0A*Message:* ${encodeURIComponent(message || 'N/A')}`;
 
     setTimeout(() => {
-        window.open(`https://wa.me/923365416775?text=${text}`, '_blank');
+        window.open(`https://wa.me/966565061740?text=${text}`, '_blank');
         this.reset();
         setTimeout(() => status.innerHTML = '', 4000);
     }, 400);
