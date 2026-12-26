@@ -836,3 +836,64 @@ footer {
     border-radius: 14px;
     border: 1px solid var(--line)
 }
+
+.page h2 {
+    font-size: 1.6rem;
+    margin-top: 40px
+}
+
+.shots {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 18px
+}
+
+.page .shots img {
+    align-self: start
+}
+
+.case {
+    max-width: 1000px;
+    padding-block: 56px 90px
+}
+
+.case h2 {
+    margin-top: 72px
+}
+
+.case .lead {
+    font-size: 1.35rem;
+    max-width: 40ch;
+    margin-top: 20px
+}
+
+.step {
+    display: grid;
+    gap: 24px;
+    padding-block: 44px;
+    border-bottom: 1px solid var(--line);
+    align-items: center
+}
+
+.step img {
+    width: min(290px, 100%);
+    margin: auto;
+    border-radius: 24px;
+    border: 6px solid #0C0E0F
+}
+
+.step h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px
+}
+
+@media(min-width:780px) {
+    .step {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 64px
+    }
+
+    .step:nth-of-type(even) img {
+        order: 2
+    }
+}

@@ -2,6 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zain.akhnd.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://zain.akhnd.com/projects/attendance.html</loc>
+  </url>
+  <url>
+    <loc>https://zain.akhnd.com/projects/step-counter.html</loc>
+  </url>
+  <url>
+    <loc>https://zain.akhnd.com/projects/study-app.html</loc>
+  </url>
+  <url>
+    <loc>https://zain.akhnd.com/projects/tools.html</loc>
+  </url>
+  <url>
+    <loc>https://zain.akhnd.com/projects/notepad.html</loc>
   </url>
 </urlset>

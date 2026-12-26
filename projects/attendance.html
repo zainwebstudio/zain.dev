@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employee Attendance App Case Study: Nibrass Al Saudi | Zain.akhnd</title>
+    <meta name="description"
+        content="How a company attendance app works: location check, time, selfie check-in and check-out, shift timing, leave and daily summaries.">
+    <link rel="canonical" href="https://zain.akhnd.com/projects/attendance.html">
+    <link rel="icon" href="../assets/img/z.svg" type="image/svg+xml">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <style>
+        .case {
+            max-width: 1000px;
+            padding-block: 56px 90px
+        }
+
+        .case h1 {
+            margin-bottom: 20px
+        }
+
+        .case h2 {
+            margin-top: 80px
+        }
+
+        .case .lead {
+            font-size: 1.35rem;
+            max-width: 40ch
+        }
+
+        .facts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px 56px;
+            margin-top: 36px;
+            padding-block: 24px;
+            border-block: 1px solid var(--line)
+        }
+
+        .facts b {
+            display: block;
+            color: var(--teal)
+        }
+
+        .step {
+            display: grid;
+            gap: 24px;
+            padding-block: 44px;
+            border-bottom: 1px solid var(--line);
+            align-items: center
+        }
+
+        .step img {
+            width: min(290px, 100%);
+            margin: auto;
+            border-radius: 24px;
+            border: 6px solid #0C0E0F;
+            box-shadow: 0 20px 40px #0007
+        }
+
+        .step h3 {
+            font-size: 1.6rem;
+            line-height: 1.2;
+            margin-bottom: 12px
+        }
+
+        @media(min-width:780px) {
+            .step {
+                grid-template-columns: 1fr 1.2fr;
+                gap: 64px
+            }
+
+            .step:nth-of-type(even) img {
+                order: 2
+            }
+        }
+    </style>
+<meta property="og:image" content="https://zain.akhnd.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body>
+    <header>
+        <div class="wrap top">
+            <a class="logo" href="../index.html"><img src="../assets/img/z.svg" alt="" width="34"
+                    height="34">Zain.akhnd</a>
+            <a class="small" href="../index.html#app">Back</a>
+        </div>
+    </header>
+
+    <main class="wrap case">
+        <h1>Nibrass Al Saudi attendance app</h1>
+        <p class="lead">A company app for recording workers’ attendance from their own phones.</p>
+        <div class="facts">
+            <p><b>Built for</b>One company’s workers</p>
+            <p><b>Made with</b>Flutter</p>
+            <p><b>Users</b>Workers and admins</p>
+        </div>
+        <h2>The problem</h2>
+        <p>The company needed a way to take its workers’ attendance. The app records where and when each worker checks
+            in and out, with a photo of the worker.</p>
+
+        <h2>What the worker sees</h2>
+        <section class="step"><img src="../assets/img/attendance/attendance-app.webp" alt="Attendance app login screen">
+            <div>
+                <h3>Sign in</h3>
+                <p>Each person logs in with an Employee ID and password. Workers and admins use the same screen and each
+                    gets their own dashboard.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-2.webp" alt="Worker dashboard">
+            <div>
+                <h3>A simple home screen</h3>
+                <p>The worker is greeted by name and has one main button, My Sites, so there is very little to learn.
+                </p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-3.webp"
+                alt="List of assigned work sites">
+            <div>
+                <h3>Assigned sites only</h3>
+                <p>The worker sees the sites they have been assigned to and picks the one they are working at.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-4.webp"
+                alt="Map showing the check-in point">
+            <div>
+                <h3>See where to check in</h3>
+                <p>A map with a pin shows the exact place the worker is assigned to check in from.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-5.webp"
+                alt="Check-in screen with photo and location">
+            <div>
+                <h3>Check in with proof</h3>
+                <p>The worker ticks the checklist items, takes a photo, gets their location and submits. Time and date
+                    are recorded. Check-out works the same way.</p>
+            </div>
+        </section>
+
+        <h2>What the admin sees</h2>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-6.webp" alt="Admin dashboard">
+            <div>
+                <h3>Admin dashboard</h3>
+                <p>Four actions cover the daily work: view sites, view workers, create a worker and mark leave.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-7.webp" alt="List of all sites">
+            <div>
+                <h3>All sites in one list</h3>
+                <p>Each site shows its allowed radius and start time, with shortcuts to its summary, history and worker
+                    assignment. New sites are added from the plus button.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-8.webp"
+                alt="Edit site location and shift timing">
+            <div>
+                <h3>Location and shift rules</h3>
+                <p>The admin picks the site on a map and sets the GPS radius, start and end times, rest break and grace
+                    period. These are used for late and duty-hour reporting.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-9.webp" alt="List of all workers">
+            <div>
+                <h3>Worker list</h3>
+                <p>Workers are listed alphabetically, and each name opens that worker’s record.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-10.webp" alt="Create worker form">
+            <div>
+                <h3>Add a new worker</h3>
+                <p>Name, Employee ID and password are required. A photo and phone number are optional.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-11.webp" alt="Mark leave form">
+            <div>
+                <h3>Mark leave</h3>
+                <p>The admin chooses a worker, a start and end date and an optional reason.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-12.webp"
+                alt="Daily site summary with absent workers">
+            <div>
+                <h3>Today at a glance</h3>
+                <p>Each site shows how many workers are assigned, present, late, absent or on leave, and names who is
+                    missing.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-13.webp"
+                alt="Attendance history filtered by date">
+            <div>
+                <h3>History by date</h3>
+                <p>The admin picks a date and sees each worker’s status, in and out times, and places for check-in and
+                    check-out photos.</p>
+            </div>
+        </section>
+        <section class="step"><img src="../assets/img/attendance/attendance-app-14.webp"
+                alt="Assign workers and GPS switch">
+            <div>
+                <h3>Assignment and GPS control</h3>
+                <p>Workers can be assigned to or removed from a site, and GPS checking can be switched on or off for
+                    each assigned worker.</p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
